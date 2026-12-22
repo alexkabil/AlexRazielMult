@@ -1,0 +1,19 @@
+<script>
+/* Pages sources : surligne la ligne ou la plage demandée dans l'adresse
+   (#L-12 ou #L-12-20) et la fait défiler au centre de l'écran. */
+(function () {
+  function show() {
+    document.querySelectorAll('.hl').forEach(function (e) { e.classList.remove('hl'); });
+    var m = location.hash.match(/^#L-(\d+)(?:-(\d+))?$/);
+    if (!m) return;
+    var a = +m[1], b = +(m[2] || m[1]), first = null;
+    for (var i = a; i <= b; i++) {
+      var e = document.getElementById('L-' + i);
+      if (e) { e.classList.add('hl'); first = first || e; }
+    }
+    if (first) first.scrollIntoView({ block: 'center' });
+  }
+  window.addEventListener('hashchange', show);
+  show();
+})();
+</script>

@@ -1,0 +1,50 @@
+/* Complète la feuille de style par défaut de pandoc. */
+body {
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  color: #1d2b2a;
+  line-height: 1.55;
+}
+h1, h2, h3 { color: #123533; line-height: 1.25; }
+h1 { margin-top: 2.2em; border-bottom: 1px solid #cfe3df; padding-bottom: .2em; }
+header h1.title { border: 0; margin-top: .5em; }
+header .subtitle { color: #4a6b67; }
+a { color: #0b7a6c; }
+
+/* Références au code */
+a.src {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: .86em;
+  background: #e9f6f3;
+  border: 1px solid #c4e5de;
+  border-radius: 4px;
+  padding: 0 .3em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+a.src:hover { background: #d3efe9; }
+
+/* Sommaire */
+nav#TOC { background: #f4faf9; border: 1px solid #d9ece8; border-radius: 8px; padding: .6em 1.2em; }
+nav#TOC > ul { padding-left: 1em; }
+
+/* Tableaux */
+table { border-collapse: collapse; margin: 1em 0; font-size: .95em; }
+th, td { border: 1px solid #d9ece8; padding: .35em .6em; vertical-align: top; }
+thead th { background: #eef7f5; }
+
+/* Code */
+pre, code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; }
+div.sourceCode, pre:not(.sourceCode) {
+  background: #f7faf9;
+  border: 1px solid #e1ecea;
+  border-radius: 6px;
+}
+pre { font-size: .85em; }
+
+/* Pages sources : ligne(s) visée(s) par une référence */
+code.sourceCode > span.hl {
+  background: #fff1a8;
+  outline: 2px solid #ffe066;
+}
+code.sourceCode > span { scroll-margin-top: 30vh; }
+.src-nav { margin: 0 0 1em; color: #4a6b67; }

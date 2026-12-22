@@ -1,0 +1,6 @@
+node_modules/
+# journal d'expérimentation (données des sessions)
+data/
+# documentation générée : npm run docs
+docs/html/
+.env
